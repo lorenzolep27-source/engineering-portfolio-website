@@ -9,8 +9,23 @@
 - Javascript
 - SQL
 
+## 0. Artifical Intelligence (AI) Declaration
+Artificial Intelligence (AI) will be used in this project but is restricted in the following ways:
+- AI will be used as a supervisor to "steer me in the right direction"
+- AI will be consulted but not left to "hands-off" development - Vibe coding
+- AI will be used in formatting practises, commonplace errors and traditional programming systems
+
+<details>
+  <summary>Claude Chat History (Chronological Order)</summary>
+  <ul>
+  <li><a href="https://claude.ai/share/dbbc8243-d019-412b-9aa2-7d3e11900289">Full Stack Learning Action Plan</a></li>
+  <li><a href="https://claude.ai/share/9d3769ec-cf38-4e29-8049-a4c5ac3a5a49">Phase 1 Resources</a></li>
+  </ul>
+</details>
+
 
 ## 1. Suggested Tech Stack 
+AI suggested tech stack for this project
 ```
 ┌──────────────────────────────────┐
 │  FRONT-END   what visitors see   │  HTML / CSS / JavaScript
@@ -28,3 +43,12 @@
 │  TOOLS       workflow            │  Git + GitHub
 └──────────────────────────────────┘
 ```
+
+## 2. Learning Resources
+These are some of the learning resources I used when making this project
+<details>
+    <summary>HTML</summary>
+    <ul>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core">MDN Core Modules</a></li>
+    </ul>
+</details>
