@@ -1,19 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lorenzo Lepiten | Portfolio</title>
-    <link rel="stylesheet" href="style.css"/>
-</head>
-<body>
-    <nav class="nav-bar">
-        <ul class="nav-links">
-            <li><a href="#home" class="active"><i class="bx bx-home"></i><span>Home</span></a></li>
-            <li><a href="#about"><i class="bx bx-id-card"></i><span>About</span></a></li>
-            <li><a href="#projects"><i class="bx bx-folder-open"></i><span>Projects</span></a></li>
-            <li><a href="#contact"><i class="bx bx-envelope"></i><span>Contact</span></a></li>
-        </ul>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lorenzo Lepiten | Engineering Portfolio</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet" />
+
+    <!-- Icons (needed for the "bx ..." classes) -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home" class="active"><i class="bx bx-home"></i><span>Home</span></a></li>
+        <li><a href="#about"><i class="bx bx-id-card"></i><span>About</span></a></li>
+        <li><a href="#projects"><i class="bx bx-folder-open"></i><span>Projects</span></a></li>
+        <li><a href="#contact"><i class="bx bx-envelope"></i><span>Contact</span></a></li>
+      </ul>
     </nav>
-</body>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container">
+            <p class="about-header">Materials Engineering | Monash University</p>
+            <h1 class="intro">Hi, I'm <span class="emphasis">Lorenzo</span>.</h1>
+          <p class="about-me">I am deeply passionate about exploring engineering problems
+            from a materials perspective.
+        </p>
+            <div>
+                <a href="https://docs.google.com/document/d/1NHLZ3IydnGiubdmQX11XuYmBoC0AT2AFuY_pcFjcdQM/edit?usp=sharing" class="button" target="_blank">View my CV</a>
+                <a href="https://www.linkedin.com/in/lorenzo-lepiten-142040318/" class="button" target="_blank">Linkedin</a>
+            </div>
+        </div>
+      </section>
+
+      <section id="about" class="hero">
+        <div class="container">
+          <h2>About</h2>
+          <p>Content goes here.</p>
+        </div>
+      </section>
+
+      <section id="projects" class="hero">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Project title</h3>
+              <p>Description.</p>
+            </article>
+            <article class="card">
+              <h3>Project title</h3>
+              <p>Description.</p>
+            </article>
+            <article class="card">
+              <h3>Project title</h3>
+              <p>Description.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="hero">
+        <div class="container">
+          <h2>Contact</h2>
+          <p>Content goes here.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Footer text</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>

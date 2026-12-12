@@ -1,16 +1,40 @@
 :root {
-  --bg:      #141616;   /* Dark Void   - page background */
-  --surface: #3d3c38;   /* Iridium     - navbar, cards */
-  --border:  #746d67;   /* Artillery   - outlines */
-  --muted:   #a49f9d;   /* Equilibrium - secondary text */
-  --text:    #f2efed;   /* warm off-white for main text */
-  --accent:  #7f1d1a;   /* Falu Red    - active nav, highlights */
+  --bg:      #141616;
+  --surface: #3d3c38;
+  --border:  #746d67;
+  --muted:   #a49f9d;
+  --text:    #f2efed;
+  --accent:  #7f1d1a;
 
   --max-width: 1000px;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html {
   scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+section {
+  min-height: 100vh;
+  padding: 120px 20px 80px;   /* top space so the fixed nav doesn't cover content */
 }
 
 .navbar {
@@ -50,3 +74,96 @@ html {
   background: var(--accent);
 }
 
+#home {
+  
+}
+
+#about {
+  
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+#contact {
+  
+}
+
+.footer {
+  padding: 32px 20px;
+  text-align: center;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .nav-links a {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  .nav-links a i {
+    display: none;
+  }
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+p {
+    margin: 0 0 1em;
+}
+
+.hero .container {
+    width: 100%;
+}
+
+h1, h2, h3 {
+    line-height: 1.15;
+    margin: 0 0 0.5em;
+}
+
+.intro {
+    font-size: 4.5rem;
+}
+
+.about-header {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.emphasis {
+     color: var(--accent)
+}
+
+.about-me {
+    max-width: 560px;
+    font-size: 1.15rem
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 25px;
+    border-radius: 999px;
+    color: var(--text);
+    text-decoration: none;
+    background: var(--surface);
+    border: 3px solid var(--accent);
+    margin: 5px
+}
