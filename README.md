@@ -14,6 +14,7 @@ Artificial Intelligence (AI) will be used in this project but is restricted in t
 - AI will be used as a supervisor to "steer me in the right direction"
 - AI will be consulted but not left to "hands-off" development - Vibe coding
 - AI will be used in formatting practises, commonplace errors and traditional programming systems
+- AI will be used to suggest code snippets for rapid prototyping and initial development foundation
 
 <details>
   <summary>Claude Chat History (Chronological Order)</summary>
@@ -49,6 +50,22 @@ These are some of the learning resources I used when making this project
 <details>
     <summary>HTML</summary>
     <ul>
-    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core">MDN Core Modules</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core">MDN Core Modules - HTML</a></li>
+</details>
+<details>
+    </ul>
+    <summary>CSS</summary>
+    <ul>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core">MDN Core Modules - CSS</a></li>
+</details>
+<details>
+    </ul>
+    <summary>Javascript</summary>
+    <ul>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core">MDN Core Modules - Javascript</a></li>
     </ul>
 </details>
+
+
+## 3. Personal Comments
+This shit is quite hard. I thought this would be a small mini-project, but learning full-stack development with a non-computer science background is difficult. As such, A.I restrictions have been eased up on (if you're viewing this commit to a previous commit)
