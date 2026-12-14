@@ -7,3 +7,15 @@ links.forEach((link) => {
     link.classList.add("active");
   });
 });
+
+const dialog = document.getElementById("dialog")
+const openButton = document.getElementById("open")
+const closeButton = document.getElementById("close")
+
+openButton.addEventListener("click", () => {
+  dialog.showModal();
+});
+
+closeButton.addEventListener("click", () => {
+  dialog.close();
+})

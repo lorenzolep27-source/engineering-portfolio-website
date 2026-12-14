@@ -94,6 +94,7 @@ section {
   padding: 24px;
   background: var(--surface);
   border: 1px solid var(--border);
+  border-radius: 25px
 }
 
 #contact {
@@ -171,7 +172,7 @@ h1, h2, h3 {
     color: var(--text);
     text-decoration: none;
     background: var(--surface);
-    border: 3px solid var(--accent);
+    border: 2px solid var(--accent);
     margin: 5px
 }
 
@@ -217,3 +218,106 @@ h1, h2, h3 {
     background: var(--border);
 }
 
+.learn-more {
+  font-size: 1rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  font-weight: bold;
+  text-decoration: underline;
+  bottom: 0;
+  left: 0;
+  margin: 0;
+  background: var(--surface);
+  border-radius: 5px;
+  border: 0;
+  font: "Montserrat", sans-serif;
+}
+
+.dialog-box {
+  opacity: 0;
+  width: 950px;
+  height: 600px;
+  border-radius: 25px;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  color: var(--text);
+  transition:
+    opacity 250ms ease,
+    transform 250ms ease,
+    display 250ms allow-discrete,   /* delay the display: none flip */
+    overlay 250ms allow-discrete;
+}
+
+.dialog-box[open] {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.button-close {
+  position: relative;
+  padding: 5px 15px;
+  background: transparent;
+  border: 0px;
+  color: var(--accent);
+  font-size: 3rem;
+  margin: 0;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+}
+
+.modal-title {
+  padding-top: 20px;
+  padding-left: 20px;
+}
+
+.modal-body {
+  padding-top: 0px;
+  margin-top: 0px;
+  padding-left: 5px;
+  padding-right: 5px;
+  text-align: justify
+}
+
+@starting-style {
+  .modal-box[open] {
+    opacity: 0;
+    transform: scale(0.95)
+  }
+}
+
+@starting-style {
+  .dialog-box[open] {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+.dialog-box::backdrop {
+  background-color: rgb(0 0 0 / 0);
+  transition:
+    background-color 250ms ease,
+    display 250ms allow-discrete,
+    overlay 250ms allow-discrete;
+}
+
+.dialog-box[open]::backdrop {
+  background-color: rgb(0 0 0 / 0.6);
+}
+
+@starting-style {
+  .dialog-box[open]::backdrop {
+    background-color: rgb(0 0 0 / 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog-box,
+  .dialog-box::backdrop {
+    transition-duration: 0ms;
+  }
+}
