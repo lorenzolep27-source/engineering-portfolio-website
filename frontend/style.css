@@ -97,8 +97,22 @@ section {
   border-radius: 25px
 }
 
+/* Contact fills one screen: content centered, footer pinned to the bottom */
 #contact {
-  
+  flex-direction: column;
+  padding-bottom: 0;
+}
+
+#contact .contact {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#contact .footer {
+  width: 100%;
 }
 
 .footer {
@@ -176,6 +190,10 @@ h1, h2, h3 {
     margin: 5px
 }
 
+.button i {
+    font-size: 1.25rem;
+}
+
 .skills-list {
     display: flex;
     flex-wrap: wrap;
@@ -192,7 +210,7 @@ h1, h2, h3 {
   border-radius: 999px;
   background: var(--surface);
   color: var(--text);
-  font-size: 0.9rem;
+  font-size: 1.2rem;
 }
 
 .about-grid {
@@ -285,15 +303,15 @@ h1, h2, h3 {
 
 @starting-style {
   .modal-box[open] {
-    opacity: 0;
-    transform: scale(0.95)
+    opacity: 1;
+    transform: scale(1)
   }
 }
 
 @starting-style {
   .dialog-box[open] {
     opacity: 0;
-    transform: scale(0.95);
+    transform: translateY(50px);
   }
 }
 
@@ -320,4 +338,36 @@ h1, h2, h3 {
   .dialog-box::backdrop {
     transition-duration: 0ms;
   }
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact .section-title {
+  justify-content: center
+}
+
+.contact-title {
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  margin-bottom: 20px;
+}
+
+.footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+    
+}
+
+.lead {
+  max-width: 560px;
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+.contact .lead {
+  margin: 0 auto 30px auto
 }

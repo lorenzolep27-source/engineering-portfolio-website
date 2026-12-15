@@ -51,18 +51,22 @@ These are some of the learning resources I used when making this project
     <summary>HTML</summary>
     <ul>
     <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core">MDN Core Modules - HTML</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/HTMLDialogElement/showModal">MDN Core Modules - showModal</a></li>
 </details>
 <details>
     </ul>
     <summary>CSS</summary>
     <ul>
     <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core">MDN Core Modules - CSS</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@starting-style">MDN Core Modules - Starting Syles</a></li>
 </details>
 <details>
     </ul>
     <summary>Javascript</summary>
     <ul>
     <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core">MDN Core Modules - Javascript</a></li>
+    <li><a href="https://www.youtube.com/watch?v=MBaw_6cPmAw">Build a popup with Javascript</a></li>
+    <li><a href="https://www.youtube.com/watch?v=r_PL0K2fGkY">Build a popup with Javascrip | 1-Minute Tutorial</a></li>
     </ul>
 </details>
 
