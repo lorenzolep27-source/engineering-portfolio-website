@@ -1,2 +1,5 @@
 portfolio-action-plan.md
 tests/
+venv
+requirements.txt
+__pycache__
