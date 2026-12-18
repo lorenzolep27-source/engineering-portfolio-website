@@ -1,0 +1,1 @@
+INSERT INTO projects (title, details) VALUES ('Personal Landing Site', 'This is a test 2');

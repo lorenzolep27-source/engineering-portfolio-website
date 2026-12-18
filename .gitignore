@@ -1,5 +1,8 @@
 portfolio-action-plan.md
 tests/
-venv
+venv/
 requirements.txt
-__pycache__
+__pycache__/
+content/
+data/
+*.db

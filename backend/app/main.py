@@ -15,7 +15,7 @@ items = []
 
 @app.get("/projects/{project_id}")
 def get_book(project_id: int):
-    conn = sqlite3.connect("libary.db")
+    conn = sqlite3.connect("projects.db")
     conn.row_factory = sqlite3.Row
 
     row = conn.execute(

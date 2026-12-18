@@ -4,6 +4,6 @@ CREATE TABLE projects (
     details TEXT NOT NULL
 );
 
-INSERT INTO projects (title, details) VALUES ("Linux Home Server", "This is a test");
+-- INSERT INTO projects (title, details) VALUES ('Linux Home Server', 'This is a test');
 
-SELECT id, title, details FROM projects where Id = 1;
+-- SELECT id, title, details FROM projects where Id = 1;
