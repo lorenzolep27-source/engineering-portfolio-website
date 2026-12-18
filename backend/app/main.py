@@ -14,12 +14,12 @@ app.add_middleware(
 items = []
 
 @app.get("/projects/{project_id}")
-def get_book(book_id: int):
+def get_book(project_id: int):
     conn = sqlite3.connect("libary.db")
     conn.row_factory = sqlite3.Row
 
     row = conn.execute(
-        "SELECT id, title, details FROM projects WHERE id = ?", (book_id,)
+        "SELECT id, title, details FROM projects WHERE id = ?", (project_id,)
     ).fetchone()
     conn.close()
 
