@@ -67,9 +67,32 @@ These are some of the learning resources I used when making this project
     <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core">MDN Core Modules - Javascript</a></li>
     <li><a href="https://www.youtube.com/watch?v=MBaw_6cPmAw">Build a popup with Javascript</a></li>
     <li><a href="https://www.youtube.com/watch?v=r_PL0K2fGkY">Build a popup with Javascrip | 1-Minute Tutorial</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API">Fetch API</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch">Using the Fetch API</a></li>
+    </ul>
+</details>
+<details>
+    </ul>
+    <summary>SQL</summary>
+    <ul>
+    <li><a href="https://sqlite.org/cli.html">SQLite download and docs</a></li>
+    </ul>
+</details>
+<details>
+    </ul>
+    <summary>FASTAPI</summary>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=iWS9ogMPOI0">Python FastAPI youtube tutorial #1</a></li>
+    <li><a href="https://www.youtube.com/watch?v=v6G_JJK01zU">Python FastAPI youtube tutorial #2</a></li>
     </ul>
 </details>
 
-
 ## 3. Personal Comments
 This shit is quite hard. I thought this would be a small mini-project, but learning full-stack development with a non-computer science background is difficult. As such, A.I restrictions have been eased up on (if you're viewing this commit to a previous commit)
+
+## 4. **New** - In depth commit updates
+For the commit named, "Internal part of backend - API and database working"
+
+I have learned for simplicity's sake, I'll work, run and code everything from the root directory, it just makes it so much easier compared to relative paths and pathlib. I may end up regretting this choice for when I push it live to my server, but that's a future problem.
+
+So I can confidently say that part of the backend is now working, just not the bit where it connects to the frontend. The database is working, SQL schema and seed.py working, seeding database from .txt or .md files working, API routing and GET of projects working.

@@ -6,3 +6,4 @@ __pycache__/
 content/
 data/
 *.db
+.env
