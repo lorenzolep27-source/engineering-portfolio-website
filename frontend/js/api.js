@@ -1,19 +1,18 @@
-document.querySelector("#open").addEventListener("click", async () => {
-  try {
-    // 1. send GET request, then pause here until the reply arrives
-    const response = await fetch("http://localhost:8000/projects/1");
+document.querySelectorAll(".learn-more").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    try {
+      const id = btn.dataset.projectId;
+      const response = await fetch(`http://localhost:8000/projects/${id}`);
+      if (!response.ok) {
+        throw new Error(`Server said ${response.status}`);
+      }
 
-    // 5. check the status code before trusting the body
-    if (!response.ok) {
-      throw new Error(`Server said ${response.status}`);
+      const project = await response.json();
+
+      document.querySelector("#details").textContent = project.details;
+      document.querySelector("#project-title h1").textContent = project.title;
+    } catch (err) {
+      document.querySelector("#details").textContent = "Couldn't load that project.";
     }
-
-    const book = await response.json();   // JSON text -> JS object
-
-    // 6. change the page (the DOM)
-    document.querySelector("#details").textContent =
-      `${book.title} by ${book.author}`;
-  } catch (err) {
-    document.querySelector("#details").textContent = "Couldn't load that book.";
-  }
+  });
 });

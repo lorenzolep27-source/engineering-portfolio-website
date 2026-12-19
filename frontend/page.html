@@ -81,7 +81,7 @@
       <section id="projects" class="hero">
         <dialog id="dialog" class="dialog-box">
           <div class="modal-header">
-            <div class="modal-title"><h1>Linux Home Server</h1></div>
+            <div class="modal-title" id="project-title"><h1></h1></div>
             <button class="button-close" id="close">&minus;</button>
           </div>
           <div class="modal-body">
@@ -96,14 +96,14 @@
               <div class="modal-body">
                 <h3>Linux Home Server</h3>
                 <p>I turned my old laptop into my own beginner homelab server. </p>
-                <button class="learn-more" id="open">Learn more</button>
+                <button class="learn-more" data-project-id="1">Learn more</button>
               </div>
             </article>
             <article class="card">
-              <div>
+              <div class="modal-body">
                 <h3>Personal Landing Site</h3>
                 <p>I made this personal profile site hosted on my own server.</p>
-                <button class="learn-more">Learn more</button>
+                <button class="learn-more" data-project-id="2">Learn more</button>
               </div>
             </article>
             <article class="card">
@@ -133,7 +133,8 @@
 
     
 
-    <script src="js/script.js"></script>
+    <script src="js/navbar.js"></script>
     <script src="js/api.js"></script>
+    <script src="js/projects.js"></script>
   </body>
 </html>
