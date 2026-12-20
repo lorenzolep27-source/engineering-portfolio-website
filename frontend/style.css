@@ -301,6 +301,13 @@ h1, h2, h3 {
   text-align: justify
 }
 
+.modal-body h1, .modal-body h2, .modal-body h3 { margin: 1em 0 0.4em; text-align: left; }
+.modal-body p { margin: 0 0 1em; }
+.modal-body ul, .modal-body ol { padding-left: 1.5em; margin: 0 0 1em; }
+.modal-body pre { overflow-x: auto; padding: 12px; border-radius: 6px; background: rgb(0 0 0 / 0.08); text-align: left; }
+.modal-body code { font-family: monospace; }
+.modal-body img { max-width: 100%; }
+
 @starting-style {
   .modal-box[open] {
     opacity: 1;

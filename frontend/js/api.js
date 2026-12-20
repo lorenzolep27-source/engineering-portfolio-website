@@ -9,7 +9,7 @@ document.querySelectorAll(".learn-more").forEach((btn) => {
 
       const project = await response.json();
 
-      document.querySelector("#details").textContent = project.details;
+      document.querySelector("#details").innerHTML = DOMPurify.sanitize(marked.parse(project.details));
       document.querySelector("#project-title h1").textContent = project.title;
     } catch (err) {
       document.querySelector("#details").textContent = "Couldn't load that project.";

@@ -2,8 +2,8 @@ import sqlite3
 from pathlib import Path
 
 # Project and file names
-projectName = f""
-projectFile = f"Test_project.txt"
+projectName = f"Linux Home Server"
+projectFile = f"Linux_Home_server.md"
 
 # Connecting to databas 
 conn = sqlite3.connect("data/projects.db")
