@@ -15,12 +15,12 @@ database = os.getenv("database")
 app = FastAPI()
 
 # Adding CORS middleware to test between frontend and backend
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["http://127.0.0.1:3000", "http://127.0.0.1:8000"],
-    allow_methods=["GET"],      
-    allow_headers=["*"],
-)
+# app.add_middleware(
+#     CORSMiddleware,
+#     allow_origins=["http://127.0.0.1:3000", "http://127.0.0.1:8000"],
+#     allow_methods=["GET"],      
+#     allow_headers=["*"],
+# )
 
 # Creating root test GET
 @app.get("/")
