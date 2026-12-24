@@ -1,11 +1,8 @@
-import os
+from pathlib import Path
 
-folder_path = "content"
+project = "01-linux_home_server"
 
-# Get only file names (excludes subfolders)
-files = [
-    f for f in os.listdir(folder_path) 
-    if os.path.isfile(os.path.join(folder_path, f))
-]
+id, title = (project.split("-"))
+title = title.replace("_", " ")
 
-print(files)
+print(id, title)

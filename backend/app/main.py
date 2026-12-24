@@ -1,4 +1,3 @@
-import sqlite3
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from backend.app import db
@@ -7,9 +6,22 @@ from dotenv import load_dotenv
 
 # Loading .env file
 load_dotenv()
+from pathlib import Path
 
 # Database directory (working in root folder)
 database = os.getenv("database")
+
+# Database directory (working in root folder)
+database = os.getenv("database")
+
+# Stop at startup if the database setting is missing or the file doesn't exist
+if not database or not Path(database).is_file():
+    raise RuntimeError(
+        f"Database not found: {database}. Run python -m backend.sql.main first"
+    )
+
+# Creating app
+app = FastAPI()
 
 # Creating app
 app = FastAPI()
