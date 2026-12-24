@@ -1,23 +1,31 @@
+import os
 import sqlite3
 from pathlib import Path
-from dotenv import load_dotenv
 
-def seed(project: str, databse: str):
-    # Project and file names
-    projectFile = project.replace("_", " ")
+def seed(project: str, database: str, content: str | None = None, table: str = "projects"):
+    # Content folder: use the one passed in, otherwise the one from .env
+    if content is None:
+        content = os.getenv("content")
 
-    # Connecting to databas 
-    conn = sqlite3.connect(databse)
+    # Title for display: "Linux_Home_Server.md" -> "Linux Home Server"
+    title = Path(project).stem.replace("_", " ")
+
+    # Read large text directly from the real file name
+    long_text = Path(content, project).read_text(encoding="utf-8")
+
+    # Connecting to database
+    conn = sqlite3.connect(database)
     cursor = conn.cursor()
 
-    # Read large text directly from a file
-    long_text = Path("content/", projectFile).read_text(encoding="utf-8")
-
-    # Running sql command to insert new data
-    cursor.execute(
-        "INSERT INTO projects (title, details) VALUES (?, ?)",
-        (project, long_text)
-    )
+    # Update the row if this project was already seeded, otherwise insert it,
+    # so running the seed again doesn't create duplicates.
+    # Table names can't be ? parameters, so it goes in with an f-string.
+    cursor.execute(f'UPDATE "{table}" SET details = ? WHERE title = ?', (long_text, title))
+    if cursor.rowcount == 0:
+        cursor.execute(
+            f'INSERT INTO "{table}" (title, details) VALUES (?, ?)',
+            (title, long_text)
+        )
 
     # Closes connection
     conn.commit()
