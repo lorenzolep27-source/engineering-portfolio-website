@@ -1,9 +1,7 @@
 portfolio-action-plan.md
 tests/
 venv/
-requirements.txt
 __pycache__/
-content/
 data/
 *.db
 .env
