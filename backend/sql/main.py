@@ -10,10 +10,6 @@ database = os.getenv("database")
 content = os.getenv("content")
 project = os.getenv("project")
 
-if database == None and not database.is_file():
-    raise RuntimeError(f"Database does not exist")
-
-
 Path(database).parent.mkdir(parents=True, exist_ok=True)
 
 # Table to create and seed (change to "projects" for the real table)

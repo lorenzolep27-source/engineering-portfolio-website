@@ -22,7 +22,7 @@ def seed(project: str, database: str, content: str | None = None, table: str = "
     # Update the row if this project was already seeded, otherwise insert it,
     # so running the seed again doesn't create duplicates.
     # Table names can't be ? parameters, so it goes in with an f-string.
-    cursor.execute(f'UPDATE "{table}" SET title = ?, details = ? WHERE id = ?', (long_text, title, id))
+    cursor.execute(f'UPDATE "{table}" SET title = ?, details = ? WHERE id = ?', (title, long_text, id))
     if cursor.rowcount == 0:
         cursor.execute(
             f'INSERT INTO "{table}" (id, title, details) VALUES (?, ?, ?)',
