@@ -1,5 +1,4 @@
 from fastapi import FastAPI
-from fastapi.middleware.cors import CORSMiddleware
 from backend.app import db
 import os
 from dotenv import load_dotenv
@@ -21,23 +20,7 @@ if not database or not Path(database).is_file():
     )
 
 # Creating app
-app = FastAPI()
-
-# Creating app
-app = FastAPI()
-
-# Adding CORS middleware to test between frontend and backend
-# app.add_middleware(
-#     CORSMiddleware,
-#     allow_origins=["http://127.0.0.1:3000", "http://127.0.0.1:8000"],
-#     allow_methods=["GET"],      
-#     allow_headers=["*"],
-# )
-
-# Creating root test GET
-@app.get("/")
-def root():
-    return {"This is": "a test"}
+app = FastAPI(openapi_url=None)
 
 # Creating GET for projects.
 @app.get("/projects/{project_id}")

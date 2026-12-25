@@ -2,7 +2,7 @@ document.querySelectorAll(".learn-more").forEach((btn) => {
   btn.addEventListener("click", async () => {
     try {
       const id = btn.dataset.projectId;
-      const response = await fetch(`./api/projects/${id}`);
+      const response = await fetch(`/api/projects/${id}`);
       if (!response.ok) {
         throw new Error(`Server said ${response.status}`);
       }
